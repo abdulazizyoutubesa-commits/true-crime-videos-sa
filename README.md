@@ -64,8 +64,9 @@ e.g. "3 Chilling TRUE Kidnapping Cases the FBI Solved With One Tiny Clue". Must 
 
 ## Voice
 
-Kokoro `am_michael`, speed 0.88, then `VOICE_FX` in render.py (pitch down ~1 semitone, warm lows, compression,
-small dark-room echo). Change `VOICE` / `VOICE_FX` there to change the channel voice.
+Kokoro `am_onyx` ("Deep 5 - onyx", chosen by the channel owner), speed 0.88, then `VOICE_FX` in render.py:
+pitch down ~2 semitones, heavy lows, compression, **no echo or reverb** (the owner asked for a dry voice).
+A quiet generated drone sits under the narration. Change `VOICE` / `VOICE_FX` in render.py to change the voice.
 
 ## Editorial rules
 

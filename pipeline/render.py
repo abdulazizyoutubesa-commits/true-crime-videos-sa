@@ -16,23 +16,12 @@ import soundfile as sf
 
 CACHE = os.path.expanduser("~/.cache/cfu")
 HERE = os.path.dirname(os.path.abspath(__file__))
-VOICE = "am_michael"   # deep US male; processed darker below (see VOICE_FX)
+VOICE = "am_onyx"      # deep US male (chosen by the channel owner: "Deep 5 - onyx")
 SPEED = 0.88
-# pitch down ~1.2 semitones (tempo kept), warm low end, softer highs, compression, small dark-room echo
-VOICE_FX = ("asetrate=24000*0.93,aresample=24000,atempo=1.0753,"
-            "equalizer=f=120:t=q:w=1:g=4,equalizer=f=3500:t=q:w=1:g=-2,"
-            "acompressor=threshold=-20dB:ratio=3:attack=10:release=200,"
-            "aecho=0.85:0.5:45|90:0.22|0.12")
-SR = 24000
-FPS = 30
-PAN = 1.06            # scene images are drawn 6% larger, then slowly panned
-
-BG = (0.055, 0.059, 0.067)
-PAPER = (0.92, 0.89, 0.81)
-MANILA = (0.79, 0.65, 0.42)
-RED = (0.72, 0.13, 0.11)
-INK = (0.93, 0.90, 0.84)
-DARK_INK = (0.13, 0.12, 0.11)
+# deep, dry narration: pitch down ~2 semitones (tempo kept), heavy lows, softer highs, compression — NO echo/reverb
+VOICE_FX = ("asetrate=24000*0.89,aresample=24000,atempo=1.1236,"
+            "equalizer=f=100:t=q:w=1.2:g=5,equalizer=f=250:t=q:w=1:g=2,equalizer=f=4000:t=q:w=1:g=-3,"
+            "acompressor=threshold=-22dB:ratio=3:attack=8:release=180")
 
 _kokoro = None
 
