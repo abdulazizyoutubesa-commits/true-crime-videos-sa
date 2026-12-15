@@ -13,6 +13,8 @@ import json, math, os, re, subprocess, sys, random, shutil
 import numpy as np
 import cairocffi as cairo
 import soundfile as sf
+import fx
+import music
 
 CACHE = os.path.expanduser("~/.cache/cfu")
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -196,7 +198,7 @@ def draw_scene(scene, W, H, idx, meta, path):
         if scene.get("sub"):
             font(ctx, "Special Elite", 40 * u); ctx.set_source_rgba(*INK, 0.85)
             centered(ctx, scene["sub"], cx, yend + 85 * u)
-        stamp(ctx, cx + sw * 0.18, yend + 200 * u, "UNSEALED", 110 * u, -0.14)
+        stamp(ctx, cx + sw * (0.24 if vertical else 0.30), y0 - size * 0.95, "UNSEALED", 90 * u, 0.12)
 
     elif t == "date":
         ctx.set_source_rgba(*RED, 0.9)
@@ -383,12 +385,16 @@ def render_video(scenes, W, H, meta, work, out_path, label):
         yexpr = f"{my/2:.1f}+{(-1)**(i//2)}*{my/3:.1f}*(t/{dur:.3f}-0.5)"
         seg = f"{work}/{label}_s{i:03d}.mp4"
         fade_out = max(0.0, dur - 0.35)
-        vf = (f"crop={W}:{H}:x='{xexpr}':y='{yexpr}',"
-              f"fade=t=in:st=0:d=0.35,fade=t=out:st={fade_out:.3f}:d=0.35,"
-              f"ass={ass},format=yuv420p")
+        pic_fx, dust_a = fx.scene_fx(sc.get("type", "card"))
+        dust = fx.dust_loop(W, H)
+        fc = (f"[0:v]crop={W}:{H}:x='{xexpr}':y='{yexpr}',{pic_fx},format=gbrp[b];"
+              f"[1:v]format=gbrp[d];"
+              f"[b][d]blend=all_mode=screen:all_opacity={dust_a}[m];"
+              f"[m]fade=t=in:st=0:d=0.35,fade=t=out:st={fade_out:.3f}:d=0.35,ass={ass},format=yuv420p[v]")
         run(["ffmpeg", "-y", "-loglevel", "error", "-loop", "1", "-framerate", str(FPS), "-i", img,
-             "-t", f"{dur:.3f}", "-vf", vf, "-c:v", "libx264", "-preset", "veryfast",
-             "-crf", "27" if not vertical else "25", "-tune", "stillimage", "-r", str(FPS), "-an", seg])
+             "-stream_loop", "-1", "-i", dust,
+             "-t", f"{dur:.3f}", "-filter_complex", fc, "-map", "[v]", "-c:v", "libx264", "-preset", "veryfast",
+             "-crf", "27" if not vertical else "25", "-r", str(FPS), "-an", seg])
         seg_list.append(seg)
         print(f"  [{label}] scene {i+1}/{len(scenes)} {dur:.1f}s", flush=True)
 
@@ -397,10 +403,11 @@ def render_video(scenes, W, H, meta, work, out_path, label):
     sf.write(f"{work}/{label}_narration_raw.wav", narration, SR)
     run(["ffmpeg", "-y", "-loglevel", "error", "-i", f"{work}/{label}_narration_raw.wav",
          "-af", VOICE_FX, "-ar", str(SR), f"{work}/{label}_narration.wav"])
-    # quiet dark drone bed, generated (no licensing issues)
-    run(["ffmpeg", "-y", "-loglevel", "error", "-f", "lavfi", "-i",
-         f"aevalsrc='0.5*sin(2*PI*55*t)*(0.6+0.4*sin(2*PI*0.07*t))+0.35*sin(2*PI*82.41*t)*(0.6+0.4*sin(2*PI*0.05*t+1))+0.2*sin(2*PI*110.3*t)':s={SR}:d={total:.3f}",
-         "-af", "lowpass=f=400,volume=0.05,afade=t=in:d=3", f"{work}/{label}_bed.wav"])
+    # mystery music bed (procedural, royalty-free) — seed varies per episode
+    seed = int(str(meta.get("number", "0")).lstrip("0") or 0)
+    sf.write(f"{work}/{label}_music.wav", music.make(total + 1, seed), SR)
+    run(["ffmpeg", "-y", "-loglevel", "error", "-i", f"{work}/{label}_music.wav",
+         "-af", "aecho=0.8:0.7:120|260:0.25|0.18,volume=0.11,afade=t=in:d=3", f"{work}/{label}_bed.wav"])
     with open(f"{work}/{label}_list.txt", "w") as f:
         for s in seg_list:
             f.write(f"file '{os.path.abspath(s)}'\n")

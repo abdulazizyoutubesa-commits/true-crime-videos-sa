@@ -66,7 +66,15 @@ e.g. "3 Chilling TRUE Kidnapping Cases the FBI Solved With One Tiny Clue". Must 
 
 Kokoro `am_onyx` ("Deep 5 - onyx", chosen by the channel owner), speed 0.88, then `VOICE_FX` in render.py:
 pitch down ~2 semitones, heavy lows, compression, **no echo or reverb** (the owner asked for a dry voice).
-A quiet generated drone sits under the narration. Change `VOICE` / `VOICE_FX` in render.py to change the voice.
+Change `VOICE` / `VOICE_FX` in render.py to change the voice.
+
+## Music & effects
+
+- `pipeline/music.py` composes a royalty-free mystery bed per episode (dark minor pads, sparse piano, sub drone, wind;
+  the progression changes with the episode number). It sits ~20 dB under the narration.
+- `pipeline/fx.py` adds light background effects: a looping dust layer on every scene (screen-blended in RGB), plus
+  per scene type — `title`: old-film flicker · `date`: a bulb that dips now and then · `name`/`end`: a slowly breathing
+  spotlight · `card`/`quote`/`timeline`: a very soft light drift. A 24-minute episode renders in ~65–70 minutes.
 
 ## Editorial rules
 
