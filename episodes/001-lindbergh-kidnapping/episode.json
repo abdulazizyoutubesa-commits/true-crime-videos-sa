@@ -1,0 +1,260 @@
+{
+  "number": "001",
+  "slug": "001-lindbergh-kidnapping",
+  "case": "Lindbergh Kidnapping",
+  "title": "The Lindbergh Kidnapping: How 296 Gold Certificates Solved the Crime of the Century",
+  "thumbnail_text": "The Crime of the Century",
+  "description": "On the night of March 1, 1932, the 20-month-old son of aviator Charles Lindbergh was taken from his nursery in Hopewell, New Jersey. What followed was a two-year hunt that ended with a single ten-dollar gold certificate and a license plate scribbled on its margin.\n\nThis episode is told from the FBI's own case history.\n\nSources:\n- FBI, Famous Cases & Criminals: Lindbergh Kidnapping — https://www.fbi.gov/history/famous-cases/lindbergh-kidnapping\n- National Archives, FBI Classification 7 (Kidnapping) — https://www.archives.gov/research/investigations/fbi/classifications/007-kidnapping.html\n\nCase File Unsealed tells real American crime stories from official records. Content is for educational and documentary purposes.\n\n#TrueCrime #FBI #Lindbergh #CaseFileUnsealed",
+  "tags": [
+    "true crime",
+    "Lindbergh kidnapping",
+    "FBI files",
+    "crime of the century",
+    "1930s crime",
+    "Bruno Richard Hauptmann",
+    "case files",
+    "documentary",
+    "American history"
+  ],
+  "sources": [
+    "https://www.fbi.gov/history/famous-cases/lindbergh-kidnapping",
+    "https://www.archives.gov/research/investigations/fbi/classifications/007-kidnapping.html"
+  ],
+  "scenes": [
+    {
+      "type": "title",
+      "heading": "The Lindbergh Kidnapping",
+      "sub": "Hopewell, New Jersey — 1932",
+      "narration": "In 1932, the most famous family in America woke up to every parent's nightmare. A ladder against the wall. An empty crib. And a note on the windowsill. This is the Lindbergh kidnapping, the case the newspapers called the crime of the century."
+    },
+    {
+      "type": "name",
+      "heading": "Charles Lindbergh",
+      "sub": "The first person to fly solo, nonstop, across the Atlantic — 1927",
+      "narration": "To understand why this case shook the nation, you have to understand who Charles Lindbergh was. In 1927 he flew alone, nonstop, from New York to Paris. Overnight he became the most celebrated man in the world. By 1932 he and his wife, Anne Morrow Lindbergh, were living on a quiet estate near Hopewell, New Jersey, trying to escape the attention."
+    },
+    {
+      "type": "date",
+      "heading": "March 1, 1932",
+      "sub": "About 9:00 p.m.",
+      "narration": "On the evening of March first, 1932, their twenty month old son, Charles Junior, was put to bed in his second floor nursery. At around ten o'clock, the child's nurse, Betty Gow, went to check on him. The crib was empty."
+    },
+    {
+      "type": "card",
+      "heading": "The nursery",
+      "lines": [
+        "A ransom note on the windowsill",
+        "Mud on the nursery floor",
+        "Footprints under the window, too faint to measure",
+        "A homemade two-section ladder, split at the joint",
+        "No blood. No fingerprints."
+      ],
+      "narration": "On the windowsill sat an envelope. Inside was a ransom note demanding fifty thousand dollars. Investigators found mud on the nursery floor and footprints under the window, too faint to measure. Nearby lay a homemade wooden ladder in two sections, split at the joint, as if it had broken under someone's weight. There was no blood and there were no fingerprints."
+    },
+    {
+      "type": "card",
+      "heading": "The first response",
+      "lines": [
+        "New Jersey State Police take charge",
+        "March 2: FBI Director J. Edgar Hoover offers the Bureau's help",
+        "The story dominates newspapers worldwide"
+      ],
+      "narration": "The New Jersey State Police took charge of the investigation. The very next day, FBI Director J. Edgar Hoover offered the Bureau's assistance. Within hours, the story was on front pages across the country, and the hunt for the Lindbergh baby became a national obsession."
+    },
+    {
+      "type": "card",
+      "heading": "A con man moves in",
+      "lines": [
+        "Gaston B. Means claims he can recover the child",
+        "Socialite Evalyn Walsh McLean pays him $100,000",
+        "His accomplice, \"The Fox,\" is later identified as Norman T. Whitaker"
+      ],
+      "narration": "Tragedy attracted opportunists. A con man named Gaston Means persuaded the wealthy socialite Evalyn Walsh McLean that he could get the baby back. She handed him one hundred thousand dollars. It was a lie from start to finish, and his partner, known only as The Fox, was later identified as Norman Whitaker."
+    },
+    {
+      "type": "card",
+      "heading": "The demand rises",
+      "lines": [
+        "March 6: a second note, postmarked Brooklyn",
+        "The ransom is raised to $70,000",
+        "March 8: a third note arrives"
+      ],
+      "narration": "Meanwhile, the real kidnapper kept writing. A second ransom note, postmarked in Brooklyn, raised the demand to seventy thousand dollars. A third note followed two days later. Whoever was behind this was patient, and confident."
+    },
+    {
+      "type": "name",
+      "heading": "Dr. John F. Condon",
+      "sub": "Retired Bronx school principal — code name \"Jafsie\"",
+      "narration": "Then an unexpected figure stepped forward. Doctor John Condon, a retired school principal from the Bronx, published an offer in a local newspaper. He would act as a go between, and add one thousand dollars of his own money. To everyone's surprise, the kidnapper accepted. Condon began communicating through newspaper ads under a code name, Jafsie."
+    },
+    {
+      "type": "card",
+      "heading": "\"Cemetery John\"",
+      "lines": [
+        "March 12: a note delivered by taxi driver Joseph Perrone",
+        "Condon meets a man called \"John\" at Woodlawn Cemetery",
+        "March 16: the baby's sleeping suit arrives as proof"
+      ],
+      "narration": "On March twelfth, a taxi driver named Joseph Perrone delivered another note. It led Condon to Woodlawn Cemetery in the Bronx, where he met a man who called himself John. Four days later, the baby's sleeping suit arrived in the mail, offered as proof that the kidnapper really had the child."
+    },
+    {
+      "type": "date",
+      "heading": "April 2, 1932",
+      "sub": "The Bronx, New York",
+      "narration": "On April second, following instructions from yet another note, Condon handed fifty thousand dollars to the man called John. In return, he received a note saying the child could be found on a boat named Nellie, near Martha's Vineyard."
+    },
+    {
+      "type": "card",
+      "heading": "The search for the Nellie",
+      "lines": [
+        "Searchers comb the waters off Martha's Vineyard",
+        "No boat named Nellie is found",
+        "The ransom has been paid. The child is still missing."
+      ],
+      "narration": "Searchers combed the waters off Martha's Vineyard. There was no boat named Nellie. The money was gone, and the child was still missing."
+    },
+    {
+      "type": "date",
+      "heading": "May 12, 1932",
+      "sub": "Near Mount Rose, New Jersey",
+      "narration": "Ten weeks after the kidnapping, a man named William Allen made a discovery in the woods near Mount Rose, about four and a half miles from the Lindbergh home. It was the body of Charles Lindbergh Junior. The coroner concluded the child had died about two months earlier."
+    },
+    {
+      "type": "card",
+      "heading": "A federal case",
+      "lines": [
+        "The President directs federal agencies to assist New Jersey",
+        "The FBI becomes coordinator",
+        "October 19, 1933: the FBI is given exclusive federal jurisdiction"
+      ],
+      "narration": "The case was now a murder investigation. The President directed federal agencies to help New Jersey, with the FBI coordinating. In October 1933, the Bureau was given exclusive federal jurisdiction. But the trail had gone cold. What investigators did have was the money."
+    },
+    {
+      "type": "card",
+      "heading": "The money trail",
+      "lines": [
+        "Much of the ransom was paid in gold certificates",
+        "Every serial number was recorded",
+        "The Bureau sends lists of the numbers to banks",
+        "May 2, 1933: 296 ten-dollar certificates surface at the Federal Reserve"
+      ],
+      "narration": "Much of the ransom had been paid in gold certificates, and every serial number had been written down. That turned the money into a trail. The Bureau sent lists of the numbers to banks. On May second, 1933, the Federal Reserve Bank of New York found two hundred and ninety six ten dollar gold certificates from the ransom. Someone was spending the money."
+    },
+    {
+      "type": "card",
+      "heading": "Wood and handwriting",
+      "lines": [
+        "Wood expert Arthur Koehler studies the ladder",
+        "He traces its lumber and the marks left by tools",
+        "Handwriting on the ransom notes is preserved for comparison"
+      ],
+      "narration": "At the same time, a wood expert named Arthur Koehler took the ladder apart, almost plank by plank. He studied the type of lumber and the tiny marks left by the tools that shaped it. If investigators ever found a suspect, the ladder might be able to testify against him."
+    },
+    {
+      "type": "date",
+      "heading": "September 15, 1934",
+      "sub": "127th Street & Lexington Avenue, New York",
+      "narration": "Then, in September 1934, the break came. At a gas station in upper Manhattan, a customer paid for his fuel with a ten dollar gold certificate. By then, gold certificates were being pulled out of circulation, and the attendant was suspicious. He wrote the car's license plate number in the margin of the bill."
+    },
+    {
+      "type": "quote",
+      "label": "FROM THE CASE HISTORY",
+      "quote": "The license plate was registered to Bruno Richard Hauptmann.",
+      "source": "FBI, Famous Cases: Lindbergh Kidnapping",
+      "narration": "Three days later, a bank teller spotted that certificate and recognized its serial number. Investigators traced the license plate. It was registered to a carpenter in the Bronx named Bruno Richard Hauptmann."
+    },
+    {
+      "type": "date",
+      "heading": "September 19, 1934",
+      "sub": "1279 East 222nd Street, the Bronx",
+      "narration": "On the morning of September nineteenth, 1934, Hauptmann was arrested outside his home. In his wallet was a twenty dollar gold certificate from the ransom. The taxi driver, Joseph Perrone, identified him. So did Doctor Condon. Hauptmann, he said, was Cemetery John."
+    },
+    {
+      "type": "card",
+      "heading": "The garage",
+      "lines": [
+        "More than $13,000 in ransom money",
+        "Gold certificates hidden in the garage, including inside a can",
+        "Hauptmann is charged with extortion, then murder"
+      ],
+      "narration": "The next day, agents and police searched Hauptmann's garage. Hidden inside, including in a can, they found more than thirteen thousand dollars of the ransom money. He was indicted for extortion in New York, and then for murder in New Jersey."
+    },
+    {
+      "type": "date",
+      "heading": "January 3, 1935",
+      "sub": "Flemington, New Jersey",
+      "narration": "The trial opened in Flemington, New Jersey, in January 1935 and lasted five weeks. Reporters and spectators packed the small town. The evidence against Hauptmann was circumstantial, but it was layered."
+    },
+    {
+      "type": "card",
+      "heading": "The evidence at trial",
+      "lines": [
+        "Tool marks on the ladder matched Hauptmann's tools",
+        "Ladder wood matched flooring in his attic",
+        "Condon's address and phone number were written inside a closet in his home",
+        "Handwriting experts linked him to the ransom notes",
+        "Ransom money was found in his garage"
+      ],
+      "narration": "Arthur Koehler testified that marks on the ladder matched Hauptmann's tools, and that one of its rails matched the flooring in Hauptmann's attic. Doctor Condon's address and phone number had been found written inside a closet in Hauptmann's home. Handwriting experts said he wrote the ransom notes. And of course, there was the money in his garage."
+    },
+    {
+      "type": "date",
+      "heading": "February 13, 1935",
+      "sub": "Verdict: guilty of first-degree murder",
+      "narration": "On February thirteenth, 1935, the jury found Bruno Richard Hauptmann guilty of first degree murder. He was sentenced to death. His appeals were rejected, all the way to the United States Supreme Court, and a request for clemency was denied."
+    },
+    {
+      "type": "date",
+      "heading": "April 3, 1936",
+      "sub": "New Jersey",
+      "narration": "On April third, 1936, Bruno Richard Hauptmann was executed. He maintained his innocence to the end, and writers and researchers have debated parts of the case ever since. But the jury's verdict, and the courts that upheld it, rested on a trail of evidence that began with a ladder and ended with a single ten dollar bill."
+    },
+    {
+      "type": "card",
+      "heading": "What the case changed",
+      "lines": [
+        "Congress passed the Federal Kidnapping Act in 1932",
+        "Taking a victim across state lines became a federal crime",
+        "It is still often called the Lindbergh Law"
+      ],
+      "narration": "The case also changed American law. In 1932, Congress passed the Federal Kidnapping Act, making it a federal crime to take a kidnapping victim across state lines. To this day, it is often called the Lindbergh Law."
+    },
+    {
+      "type": "end",
+      "heading": "Subscribe for the next case file",
+      "sub": "Real cases. Official records.",
+      "narration": "That's the file on the Lindbergh kidnapping. If you want the next case opened, subscribe to Case File Unsealed. Every story comes from the official record."
+    }
+  ],
+  "short": {
+    "scenes": [
+      {
+        "type": "date",
+        "heading": "September 15, 1934",
+        "sub": "A gas station in New York",
+        "narration": "In 1934, a man paid for gas with a ten dollar gold certificate. The attendant thought it looked odd, so he wrote the car's license plate on the bill."
+      },
+      {
+        "type": "card",
+        "heading": "The ransom money",
+        "lines": [
+          "Every serial number was recorded",
+          "The bill matched the Lindbergh ransom"
+        ],
+        "narration": "That bill's serial number matched the Lindbergh ransom, paid two years earlier for the kidnapped son of America's most famous pilot."
+      },
+      {
+        "type": "name",
+        "heading": "Bruno Richard Hauptmann",
+        "sub": "Arrested September 19, 1934",
+        "narration": "The plate led to Bruno Richard Hauptmann. In his garage, police found more than thirteen thousand dollars of the ransom. A license plate scribbled on a ten dollar bill cracked the crime of the century."
+      },
+      {
+        "type": "end",
+        "heading": "Full case on the channel",
+        "sub": "Case File Unsealed",
+        "narration": "The full case file is on our channel."
+      }
+    ]
+  }
+}
