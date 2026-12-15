@@ -23,18 +23,19 @@ python3 pipeline/render.py episodes/<slug>/episode.json /tmp/out/<slug>
 |---|---|
 | `number` | "002", "003", … (next after the highest in log.json) |
 | `slug` | `NNN-kebab-case-name` |
-| `case` | exact case name as in queue.json |
+| `theme` | the theme shared by the 3 cases |
 | `title` | YouTube title, ≤ 100 chars |
 | `thumbnail_text` | 0–4 words, not a copy of the title |
 | `description` | summary + `Sources:` list with URLs + hashtags |
 | `tags` | 6–12 strings |
 | `sources` | URLs actually used |
-| `scenes` | 30–40 scenes, ~2,000–2,300 narration words in total (see Story structure) |
+| `cases` | the 3 case names (exactly as in queue.json) |
+| `scenes` | 45–60 scenes, ~3,000–3,400 narration words in total (see Format) |
 | `short.scenes` | 3–4 scenes, ≤ 120 narration words (must stay under 59 s) |
 
 Scene types (every scene has `narration`):
 
-- `title` — `heading`, `sub`
+- `title` — `heading`, `sub`, optional `kicker` (e.g. "CASE 2 OF 3")
 - `date` — `heading` (a date or a time), `sub` (place)
 - `name` — `heading` (person), `sub` (role / one line)
 - `card` — `heading`, `lines` (2–5 short facts)
@@ -44,26 +45,27 @@ Scene types (every scene has `narration`):
 
 Write numbers in narration as words where TTS could misread them ("nineteen thirty-two", "fifty thousand dollars").
 
-## Story structure (long video, ~14–16 min, ~2,000–2,300 words)
+## Format — 3 TRUE cases per episode (Mr. Nightmare-style compilation)
 
-| share of runtime | stage | goal |
-|---|---|---|
-| first ~20 s | Hook | open on the most intriguing true detail — no greeting, no channel intro, no "subscribe" |
-| ~5% | Why this case is strange | state the central question |
-| ~12% | The people | who they were, so viewers care |
-| ~12% | The mystery begins | the crime / disappearance |
-| ~12% | First discovery | renew curiosity |
-| ~15% | Complications | dead ends, false leads, con men |
-| ~15% | Evidence & contradictions | let the viewer weigh it |
-| ~15% | The main reveal | the break / arrest / verdict (or, if unsolved, the strongest facts) |
-| ~8% | Ending & analysis | what it meant, what changed |
-| last ~20 s | Question to viewers + channel promise | e.g. "After all this evidence, do you think the whole truth came out?" then "Here we open the case files everyone thought were closed." |
+Every episode is **3 real cases on one theme** (kidnappings, heists, spies, 1930s gangsters, escapes…),
+~22–25 min, ~3,000–3,400 narration words, 45–60 scenes. Uploads: Tue, Sat, Sun.
 
-If the sources only support a shorter episode, make it shorter — never pad or invent.
+| part | content |
+|---|---|
+| Cold open (~30 s) | the single most intriguing TRUE detail from case 1, then one line teasing cases 2 and 3 — no greeting, no "subscribe" |
+| Case 1 / 2 / 3 (~7 min each) | starts with a `title` scene whose `kicker` is "CASE 1 OF 3" etc. Inside each case: hook → the people → the crime / mystery → investigation & false leads → evidence & contradictions → the break / verdict (or, if unsolved, the strongest facts) → one-line aftermath |
+| Ending (~30 s) | `end` scene: a question to viewers tied to the episode ("Which of these three cases do you think came closest to never being solved?") + the promise "Here we open the case files everyone thought were closed." |
 
-**Titles** make the viewer want to know, without giving the ending away, and must stay true to the record
-("The $10 Bill That Cracked the Crime of the Century", not "Lindbergh kidnapping story").
-**Thumbnail text** is 0–4 words, complements the title instead of repeating it.
+Order the cases so the strongest one is last. If the sources only support shorter cases, make them shorter — never pad or invent.
+
+**Title formula:** `3 <Disturbing|Chilling|Terrifying|Bizarre|Unsettling> TRUE <theme> Cases <hook>` —
+e.g. "3 Chilling TRUE Kidnapping Cases the FBI Solved With One Tiny Clue". Must stay true to the record.
+**Thumbnail text:** 0–4 words that complement the title (e.g. "ONE CLUE.", "NEVER FOUND").
+
+## Voice
+
+Kokoro `am_michael`, speed 0.88, then `VOICE_FX` in render.py (pitch down ~1 semitone, warm lows, compression,
+small dark-room echo). Change `VOICE` / `VOICE_FX` there to change the channel voice.
 
 ## Editorial rules
 

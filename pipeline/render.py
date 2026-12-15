@@ -16,8 +16,13 @@ import soundfile as sf
 
 CACHE = os.path.expanduser("~/.cache/cfu")
 HERE = os.path.dirname(os.path.abspath(__file__))
-VOICE = "am_michael"
-SPEED = 0.94
+VOICE = "am_michael"   # deep US male; processed darker below (see VOICE_FX)
+SPEED = 0.88
+# pitch down ~1.2 semitones (tempo kept), warm low end, softer highs, compression, small dark-room echo
+VOICE_FX = ("asetrate=24000*0.93,aresample=24000,atempo=1.0753,"
+            "equalizer=f=120:t=q:w=1:g=4,equalizer=f=3500:t=q:w=1:g=-2,"
+            "acompressor=threshold=-20dB:ratio=3:attack=10:release=200,"
+            "aecho=0.85:0.5:45|90:0.22|0.12")
 SR = 24000
 FPS = 30
 PAN = 1.06            # scene images are drawn 6% larger, then slowly panned
@@ -181,7 +186,7 @@ def draw_scene(scene, W, H, idx, meta, path):
 
     if t == "title":
         font(ctx, "Special Elite", 40 * u); ctx.set_source_rgb(*RED)
-        centered(ctx, f"CASE FILE No. {meta.get('number', '001')}", cx, top + sh * (0.30 if vertical else 0.24))
+        centered(ctx, scene.get("kicker") or f"CASE FILE No. {meta.get('number', '001')}", cx, top + sh * (0.30 if vertical else 0.24))
         size, lines = fit_lines(ctx, "Bebas Neue", scene["heading"].upper(), sw * 0.86, sh * 0.38,
                                 int(190 * u), int(90 * u), 0.95)
         ctx.set_source_rgb(*INK)
@@ -384,13 +389,15 @@ def render_video(scenes, W, H, meta, work, out_path, label):
               f"ass={ass},format=yuv420p")
         run(["ffmpeg", "-y", "-loglevel", "error", "-loop", "1", "-framerate", str(FPS), "-i", img,
              "-t", f"{dur:.3f}", "-vf", vf, "-c:v", "libx264", "-preset", "veryfast",
-             "-crf", "25", "-tune", "stillimage", "-r", str(FPS), "-an", seg])
+             "-crf", "27" if not vertical else "25", "-tune", "stillimage", "-r", str(FPS), "-an", seg])
         seg_list.append(seg)
         print(f"  [{label}] scene {i+1}/{len(scenes)} {dur:.1f}s", flush=True)
 
     narration = np.concatenate(all_audio)
     total = len(narration) / SR
-    sf.write(f"{work}/{label}_narration.wav", narration, SR)
+    sf.write(f"{work}/{label}_narration_raw.wav", narration, SR)
+    run(["ffmpeg", "-y", "-loglevel", "error", "-i", f"{work}/{label}_narration_raw.wav",
+         "-af", VOICE_FX, "-ar", str(SR), f"{work}/{label}_narration.wav"])
     # quiet dark drone bed, generated (no licensing issues)
     run(["ffmpeg", "-y", "-loglevel", "error", "-f", "lavfi", "-i",
          f"aevalsrc='0.5*sin(2*PI*55*t)*(0.6+0.4*sin(2*PI*0.07*t))+0.35*sin(2*PI*82.41*t)*(0.6+0.4*sin(2*PI*0.05*t+1))+0.2*sin(2*PI*110.3*t)':s={SR}:d={total:.3f}",

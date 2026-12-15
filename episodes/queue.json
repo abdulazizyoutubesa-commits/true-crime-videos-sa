@@ -1,66 +1,306 @@
 {
-  "note": "Cases are taken from the top. Each must have an FBI Famous Cases page. Skip any case already listed in log.json.",
+  "note": "Each episode is a 3-case compilation on one theme (Mr. Nightmare-style). Pick the theme with the most unused cases first, rotating themes so two consecutive episodes never share a theme. Skip cases already in log.json (a log entry lists its cases in 'cases').",
   "fbi_index": "https://www.fbi.gov/history/famous-cases",
   "cases": [
-    {"case": "D.B. Cooper Hijacking", "status": "unsolved"},
-    {"case": "Bonnie and Clyde", "status": "closed"},
-    {"case": "Brink's Robbery", "status": "solved"},
-    {"case": "John Dillinger", "status": "closed"},
-    {"case": "Alcatraz Escape", "status": "unsolved"},
-    {"case": "Al Capone", "status": "convicted"},
-    {"case": "Greenlease Kidnapping", "status": "solved"},
-    {"case": "Frank Sinatra, Jr., Kidnapping", "status": "solved"},
-    {"case": "Jack Gilbert Graham", "status": "convicted"},
-    {"case": "Isabella Stewart Gardner Museum Heist", "status": "unsolved"},
-    {"case": "George \"Machine Gun\" Kelly", "status": "convicted"},
-    {"case": "Kansas City Massacre and \"Pretty Boy\" Floyd", "status": "closed"},
-    {"case": "Barker/Karpis Gang", "status": "closed"},
-    {"case": "Lester Gillis (\"Baby Face\" Nelson)", "status": "closed"},
-    {"case": "Hollow Nickel/Rudolf Abel", "status": "convicted"},
-    {"case": "Robert Hanssen", "status": "convicted"},
-    {"case": "Aldrich Ames", "status": "convicted"},
-    {"case": "Charles Ross Kidnapping", "status": "solved"},
-    {"case": "Krupp Diamond Theft", "status": "solved"},
-    {"case": "Stradivarius Violin Cases", "status": "solved"},
-    {"case": "Thomas Capano and the Murder of Anne Marie Fahey", "status": "convicted"},
-    {"case": "Osage Murders Case", "status": "convicted"},
-    {"case": "Unabomber", "status": "convicted"},
-    {"case": "Bernie Madoff Case", "status": "convicted"},
-    {"case": "John Gotti", "status": "convicted"},
-    {"case": "Joe Pistone, Undercover Agent", "status": "closed"},
-    {"case": "Pizza Connection", "status": "convicted"},
-    {"case": "Patty Hearst", "status": "closed"},
-    {"case": "Gerhard Arthur Puff", "status": "convicted"},
-    {"case": "Brady Gang", "status": "closed"},
-    {"case": "Duquesne Spy Ring", "status": "convicted"},
-    {"case": "Nazi Saboteurs and George Dasch", "status": "convicted"},
-    {"case": "Velvalee Dickinson, the \"Doll Woman\"", "status": "convicted"},
-    {"case": "Betty Grable and the Extortion Letters", "status": "solved"},
-    {"case": "Richard Floyd McCoy, Jr.", "status": "convicted"},
-    {"case": "Beltway (D.C.) Snipers", "status": "convicted"},
-    {"case": "Eric Rudolph", "status": "convicted"},
-    {"case": "Harvey's Casino Bomb", "status": "convicted"},
-    {"case": "Enron", "status": "convicted"},
-    {"case": "Operation Greylord", "status": "convicted"},
-    {"case": "ABSCAM", "status": "convicted"},
-    {"case": "Morris Worm", "status": "convicted"},
-    {"case": "Melissa Virus", "status": "convicted"},
-    {"case": "Black Tom 1916 Bombing", "status": "closed"},
-    {"case": "Roger \"The Terrible\" Touhy", "status": "closed"},
-    {"case": "Nussbaum and Wilcoxson", "status": "convicted"},
-    {"case": "Judge Vance Murder", "status": "convicted"},
-    {"case": "Durkin - Murder of an FBI Agent", "status": "convicted"},
-    {"case": "Joseph Edward Earlywine", "status": "convicted"},
-    {"case": "John Elgin Johnson", "status": "closed"},
-    {"case": "James Edward Testerman", "status": "closed"},
-    {"case": "Billie Austin Bryant", "status": "convicted"},
-    {"case": "Atom Spy Case/Rosenbergs", "status": "convicted"},
-    {"case": "Brian P. Regan Espionage", "status": "convicted"},
-    {"case": "John Anthony Walker Jr.", "status": "convicted"},
-    {"case": "Ana Montes", "status": "convicted"},
-    {"case": "Fur Dressers Case", "status": "convicted"},
-    {"case": "Tennessee Waltz", "status": "convicted"},
-    {"case": "Operation Illwind", "status": "convicted"},
-    {"case": "Exxon Valdez Oil Spill", "status": "closed"}
+    {
+      "case": "D.B. Cooper Hijacking",
+      "status": "unsolved",
+      "theme": "hijackings & bombings"
+    },
+    {
+      "case": "Bonnie and Clyde",
+      "status": "closed",
+      "theme": "1930s gangsters"
+    },
+    {
+      "case": "Brink's Robbery",
+      "status": "solved",
+      "theme": "heists & robberies"
+    },
+    {
+      "case": "John Dillinger",
+      "status": "closed",
+      "theme": "1930s gangsters"
+    },
+    {
+      "case": "Alcatraz Escape",
+      "status": "unsolved",
+      "theme": "escapes & manhunts"
+    },
+    {
+      "case": "Al Capone",
+      "status": "convicted",
+      "theme": "1930s gangsters"
+    },
+    {
+      "case": "Greenlease Kidnapping",
+      "status": "solved",
+      "theme": "kidnapping"
+    },
+    {
+      "case": "Frank Sinatra, Jr., Kidnapping",
+      "status": "solved",
+      "theme": "kidnapping"
+    },
+    {
+      "case": "Jack Gilbert Graham",
+      "status": "convicted",
+      "theme": "hijackings & bombings"
+    },
+    {
+      "case": "Isabella Stewart Gardner Museum Heist",
+      "status": "unsolved",
+      "theme": "heists & robberies"
+    },
+    {
+      "case": "George \"Machine Gun\" Kelly",
+      "status": "convicted",
+      "theme": "1930s gangsters"
+    },
+    {
+      "case": "Kansas City Massacre and \"Pretty Boy\" Floyd",
+      "status": "closed",
+      "theme": "1930s gangsters"
+    },
+    {
+      "case": "Barker/Karpis Gang",
+      "status": "closed",
+      "theme": "1930s gangsters"
+    },
+    {
+      "case": "Lester Gillis (\"Baby Face\" Nelson)",
+      "status": "closed",
+      "theme": "1930s gangsters"
+    },
+    {
+      "case": "Hollow Nickel/Rudolf Abel",
+      "status": "convicted",
+      "theme": "spies & traitors"
+    },
+    {
+      "case": "Robert Hanssen",
+      "status": "convicted",
+      "theme": "spies & traitors"
+    },
+    {
+      "case": "Aldrich Ames",
+      "status": "convicted",
+      "theme": "spies & traitors"
+    },
+    {
+      "case": "Charles Ross Kidnapping",
+      "status": "solved",
+      "theme": "kidnapping"
+    },
+    {
+      "case": "Krupp Diamond Theft",
+      "status": "solved",
+      "theme": "heists & robberies"
+    },
+    {
+      "case": "Stradivarius Violin Cases",
+      "status": "solved",
+      "theme": "heists & robberies"
+    },
+    {
+      "case": "Thomas Capano and the Murder of Anne Marie Fahey",
+      "status": "convicted",
+      "theme": "murders solved"
+    },
+    {
+      "case": "Osage Murders Case",
+      "status": "convicted",
+      "theme": "murders solved"
+    },
+    {
+      "case": "Unabomber",
+      "status": "convicted",
+      "theme": "murders solved"
+    },
+    {
+      "case": "Bernie Madoff Case",
+      "status": "convicted",
+      "theme": "frauds, hackers & extortion"
+    },
+    {
+      "case": "John Gotti",
+      "status": "convicted",
+      "theme": "mob & undercover"
+    },
+    {
+      "case": "Joe Pistone, Undercover Agent",
+      "status": "closed",
+      "theme": "mob & undercover"
+    },
+    {
+      "case": "Pizza Connection",
+      "status": "convicted",
+      "theme": "mob & undercover"
+    },
+    {
+      "case": "Patty Hearst",
+      "status": "closed",
+      "theme": "kidnapping"
+    },
+    {
+      "case": "Gerhard Arthur Puff",
+      "status": "convicted",
+      "theme": "escapes & manhunts"
+    },
+    {
+      "case": "Brady Gang",
+      "status": "closed",
+      "theme": "1930s gangsters"
+    },
+    {
+      "case": "Duquesne Spy Ring",
+      "status": "convicted",
+      "theme": "spies & traitors"
+    },
+    {
+      "case": "Nazi Saboteurs and George Dasch",
+      "status": "convicted",
+      "theme": "spies & traitors"
+    },
+    {
+      "case": "Velvalee Dickinson, the \"Doll Woman\"",
+      "status": "convicted",
+      "theme": "spies & traitors"
+    },
+    {
+      "case": "Betty Grable and the Extortion Letters",
+      "status": "solved",
+      "theme": "frauds, hackers & extortion"
+    },
+    {
+      "case": "Richard Floyd McCoy, Jr.",
+      "status": "convicted",
+      "theme": "hijackings & bombings"
+    },
+    {
+      "case": "Beltway (D.C.) Snipers",
+      "status": "convicted",
+      "theme": "escapes & manhunts"
+    },
+    {
+      "case": "Eric Rudolph",
+      "status": "convicted",
+      "theme": "escapes & manhunts"
+    },
+    {
+      "case": "Harvey's Casino Bomb",
+      "status": "convicted",
+      "theme": "hijackings & bombings"
+    },
+    {
+      "case": "Enron",
+      "status": "convicted",
+      "theme": "frauds, hackers & extortion"
+    },
+    {
+      "case": "Operation Greylord",
+      "status": "convicted",
+      "theme": "mob & undercover"
+    },
+    {
+      "case": "ABSCAM",
+      "status": "convicted",
+      "theme": "mob & undercover"
+    },
+    {
+      "case": "Morris Worm",
+      "status": "convicted",
+      "theme": "frauds, hackers & extortion"
+    },
+    {
+      "case": "Melissa Virus",
+      "status": "convicted",
+      "theme": "frauds, hackers & extortion"
+    },
+    {
+      "case": "Black Tom 1916 Bombing",
+      "status": "closed",
+      "theme": "hijackings & bombings"
+    },
+    {
+      "case": "Roger \"The Terrible\" Touhy",
+      "status": "closed",
+      "theme": "1930s gangsters"
+    },
+    {
+      "case": "Nussbaum and Wilcoxson",
+      "status": "convicted",
+      "theme": "heists & robberies"
+    },
+    {
+      "case": "Judge Vance Murder",
+      "status": "convicted",
+      "theme": "murders solved"
+    },
+    {
+      "case": "Durkin - Murder of an FBI Agent",
+      "status": "convicted",
+      "theme": "murders solved"
+    },
+    {
+      "case": "Joseph Edward Earlywine",
+      "status": "convicted",
+      "theme": "escapes & manhunts"
+    },
+    {
+      "case": "John Elgin Johnson",
+      "status": "closed",
+      "theme": "escapes & manhunts"
+    },
+    {
+      "case": "James Edward Testerman",
+      "status": "closed",
+      "theme": "escapes & manhunts"
+    },
+    {
+      "case": "Billie Austin Bryant",
+      "status": "convicted",
+      "theme": "escapes & manhunts"
+    },
+    {
+      "case": "Atom Spy Case/Rosenbergs",
+      "status": "convicted",
+      "theme": "spies & traitors"
+    },
+    {
+      "case": "Brian P. Regan Espionage",
+      "status": "convicted",
+      "theme": "spies & traitors"
+    },
+    {
+      "case": "John Anthony Walker Jr.",
+      "status": "convicted",
+      "theme": "spies & traitors"
+    },
+    {
+      "case": "Ana Montes",
+      "status": "convicted",
+      "theme": "spies & traitors"
+    },
+    {
+      "case": "Fur Dressers Case",
+      "status": "convicted",
+      "theme": "mob & undercover"
+    },
+    {
+      "case": "Tennessee Waltz",
+      "status": "convicted",
+      "theme": "mob & undercover"
+    },
+    {
+      "case": "Operation Illwind",
+      "status": "convicted",
+      "theme": "mob & undercover"
+    },
+    {
+      "case": "Exxon Valdez Oil Spill",
+      "status": "closed",
+      "theme": "frauds, hackers & extortion"
+    }
   ]
 }
