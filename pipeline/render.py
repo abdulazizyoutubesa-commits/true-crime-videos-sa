@@ -22,6 +22,16 @@ SPEED = 0.88
 VOICE_FX = ("asetrate=24000*0.89,aresample=24000,atempo=1.1236,"
             "equalizer=f=100:t=q:w=1.2:g=5,equalizer=f=250:t=q:w=1:g=2,equalizer=f=4000:t=q:w=1:g=-3,"
             "acompressor=threshold=-22dB:ratio=3:attack=8:release=180")
+SR = 24000
+FPS = 30
+PAN = 1.06            # scene images are drawn 6% larger, then slowly panned
+
+BG = (0.055, 0.059, 0.067)
+PAPER = (0.92, 0.89, 0.81)
+MANILA = (0.79, 0.65, 0.42)
+RED = (0.72, 0.13, 0.11)
+INK = (0.93, 0.90, 0.84)
+DARK_INK = (0.13, 0.12, 0.11)
 
 _kokoro = None
 
