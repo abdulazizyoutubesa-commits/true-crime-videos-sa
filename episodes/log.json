@@ -7,10 +7,11 @@
       "date": "2026-12-15",
       "title": "The Lindbergh Kidnapping: The $10 Bill That Solved the Crime of the Century",
       "long_video_id": "8-YYCkdh5ps",
-      "short_video_id": "pending",
+      "short_video_id": "b7XvwmfCabM",
       "zapier_run_id": "01a27975-9579-7633-8cb1-98985a703767",
       "branch": "ep-001-lindbergh-kidnapping",
-      "sha": "c170e207b65ff1501fcec7642b941343e0ffad17"
+      "sha": "c170e207b65ff1501fcec7642b941343e0ffad17",
+      "short_uploaded": "manual"
     }
   ]
 }
