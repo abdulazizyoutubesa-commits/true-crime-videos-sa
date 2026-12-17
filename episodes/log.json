@@ -12,6 +12,23 @@
       "branch": "ep-001-lindbergh-kidnapping",
       "sha": "c170e207b65ff1501fcec7642b941343e0ffad17",
       "short_uploaded": "manual"
+    },
+    {
+      "number": "002",
+      "theme": "spies & traitors",
+      "cases": [
+        "Velvalee Dickinson, the \"Doll Woman\"",
+        "Hollow Nickel/Rudolf Abel",
+        "Robert Hanssen"
+      ],
+      "slug": "002-spies-and-traitors",
+      "date": "2026-12-17",
+      "title": "3 Bizarre TRUE Spy Cases: Coded Dolls, a Hollow Nickel and a Traitor Inside the FBI",
+      "long_video_id": "OAup5mRWTpo",
+      "short_video_id": "pending",
+      "zapier_run_id": "01a2834a-3f50-7dd0-8438-b8a3de41aee5",
+      "branch": "ep-002-spies-and-traitors",
+      "sha": "360ca2dc3b8160b45d60cc99aa35f62d9b11099a"
     }
   ]
 }
