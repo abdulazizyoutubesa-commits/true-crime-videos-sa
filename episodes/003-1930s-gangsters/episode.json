@@ -1,0 +1,513 @@
+{
+  "number": "003",
+  "slug": "003-1930s-gangsters",
+  "theme": "1930s gangsters",
+  "cases": [
+    "Bonnie and Clyde",
+    "Barker/Karpis Gang",
+    "George \"Machine Gun\" Kelly"
+  ],
+  "title": "3 Chilling TRUE 1930s Gangster Cases Where Tiny Clues Cracked the Case",
+  "thumbnail_text": "3 TINY CLUES.",
+  "description": "An empty medicine bottle in a stolen car. A fingerprint on a gasoline can left by the side of a road. And a kidnapped oilman who listened every day for the same airplane passing overhead.\nThree true 1930s gangster cases, told from the FBI's own files.\n\nCases:\n0:00 Intro\n0:53 1. Bonnie and Clyde (1930-1934)\n7:40 2. The Barker/Karpis Gang (1933-1936)\n14:14 3. Machine Gun Kelly and the Urschel kidnapping (1933)\n\nSources:\n- FBI, Bonnie and Clyde: https://www.fbi.gov/history/famous-cases/bonnie-and-clyde\n- FBI, Year of the Gangster, Part 2 (2009): https://www.fbi.gov/news/stories/2009/may/year-of-the-gangster-part-2\n- Library of Congress, Headlines & Heroes, Famous Couples: Bonnie and Clyde: https://blogs.loc.gov/headlinesandheroes/2022/01/famous-couples-bonnie-and-clyde/\n- FBI, Barker/Karpis Gang: https://www.fbi.gov/history/famous-cases/barker-karpis-gang\n- FBI, Barker-Karpis Gang and Russell Gibson's Notebook: https://www.fbi.gov/history/artifacts/barker-karpis-gang-and-russell-gibsons-notebook\n- MNopedia (Minnesota Historical Society), Barker-Karpis Gang: https://www.mnhs.org/mnopedia/search/index/group/barker-karpis-gang\n- FBI, Famous Cases: George \"Machine Gun\" Kelly (archived copy): https://corpora.tika.apache.org/base/docs/govdocs1/171/171016.html\n- FBI 100, \"Machine Gun\" Kelly and the G-Men legend (archived copy): https://corpora.tika.apache.org/base/docs/govdocs1/171/171013.html\n- Oklahoma Historical Society, Urschel Kidnapping: https://www.okhistory.org/publications/enc/entry.php?entry=UR009\n- National Archives, Gangsters, G-Men, and Archivists: https://unwritten-record.blogs.archives.gov/?p=1843\n- Oklahoma Gazette, Kidnapped (2013): https://www.okgazette.com/?p=14933\n\nCase File Unsealed tells real American crime stories from official records. Content is for educational and documentary purposes.\n\n#TrueCrime #CaseFileUnsealed #FBI #BonnieAndClyde #Gangsters",
+  "tags": [
+    "true crime",
+    "1930s gangsters",
+    "FBI files",
+    "Bonnie and Clyde",
+    "Machine Gun Kelly",
+    "Barker Karpis gang",
+    "Ma Barker",
+    "Alvin Karpis",
+    "Urschel kidnapping",
+    "public enemy era",
+    "documentary",
+    "case files"
+  ],
+  "sources": [
+    "https://www.fbi.gov/history/famous-cases/bonnie-and-clyde",
+    "https://www.fbi.gov/news/stories/2009/may/year-of-the-gangster-part-2",
+    "https://blogs.loc.gov/headlinesandheroes/2022/01/famous-couples-bonnie-and-clyde/",
+    "https://www.fbi.gov/history/famous-cases/barker-karpis-gang",
+    "https://www.fbi.gov/history/artifacts/barker-karpis-gang-and-russell-gibsons-notebook",
+    "https://www.mnhs.org/mnopedia/search/index/group/barker-karpis-gang",
+    "https://corpora.tika.apache.org/base/docs/govdocs1/171/171016.html",
+    "https://corpora.tika.apache.org/base/docs/govdocs1/171/171013.html",
+    "https://www.okhistory.org/publications/enc/entry.php?entry=UR009",
+    "https://unwritten-record.blogs.archives.gov/?p=1843",
+    "https://www.okgazette.com/?p=14933"
+  ],
+  "scenes": [
+    {
+      "type": "date",
+      "heading": "Before May 1933",
+      "sub": "Pawhuska, Oklahoma",
+      "narration": "Sometime before May nineteen thirty-three, a stolen Ford was found abandoned in Pawhuska, Oklahoma. It had been stolen in Illinois. Inside was something nobody would think twice about: an empty prescription bottle. Federal agents traced that bottle to a drugstore in Nacogdoches, Texas. The prescription had been written for a woman whose nephew was a young Texas outlaw. His name was Clyde Barrow."
+    },
+    {
+      "type": "card",
+      "heading": "Tonight's files",
+      "lines": [
+        "An empty medicine bottle",
+        "A fingerprint on a gas can",
+        "An airplane that flew over twice a day"
+      ],
+      "narration": "Tonight, three true gangster cases from the nineteen thirties, from the files of the FBI. An empty medicine bottle. A fingerprint on a gasoline can, found by the side of a road. And a kidnapped oilman, blindfolded on a farm, who listened every day for the same airplane passing overhead."
+    },
+    {
+      "type": "title",
+      "kicker": "CASE 1 OF 3",
+      "heading": "Bonnie and Clyde",
+      "sub": "Texas to Louisiana, 1930 to 1934",
+      "narration": "Case one. Bonnie and Clyde. Two young people from West Dallas, a string of stolen cars, and a federal case built on a medicine bottle."
+    },
+    {
+      "type": "name",
+      "heading": "Bonnie Parker",
+      "sub": "Born October 1, 1910, Rowena, Texas",
+      "narration": "Bonnie Parker was born in Rowena, Texas, on October first, nineteen ten. After her father died, her mother moved the family to Cement City, near West Dallas. Before she turned sixteen, Bonnie married a man named Roy Thornton. By nineteen twenty-nine, he was in prison."
+    },
+    {
+      "type": "name",
+      "heading": "Clyde Champion Barrow",
+      "sub": "Born March 24, 1909, Ellis County, Texas",
+      "narration": "Clyde Champion Barrow was born in Ellis County, Texas, on March twenty-fourth, nineteen oh nine. His family moved to West Dallas in the early nineteen twenties. His first arrest, in nineteen twenty-six, was for failing to return a rental car on time."
+    },
+    {
+      "type": "date",
+      "heading": "January 1930",
+      "sub": "West Dallas, Texas",
+      "narration": "They met in Texas in January nineteen thirty. Bonnie was nineteen, and still married to her imprisoned husband. Clyde was about twenty. Soon after they met, Clyde was arrested for a burglary and jailed. According to the FBI, he escaped with a gun Bonnie smuggled in to him. He was caught again, and sent to the Eastham prison farm in Texas."
+    },
+    {
+      "type": "date",
+      "heading": "February 1932",
+      "sub": "Clyde is paroled",
+      "narration": "In February nineteen thirty-two, Clyde was paroled. He went straight back to Bonnie, and they went on the road. Over the next two years, the gang around them kept changing: Raymond Hamilton, then a young man named William Daniel Jones, and in the spring of nineteen thirty-three, Clyde's brother, Buck Barrow, fresh out of prison with a pardon from the governor, and Buck's wife, Blanche."
+    },
+    {
+      "type": "card",
+      "heading": "A problem of jurisdiction",
+      "lines": [
+        "Robbery and murder: state crimes",
+        "Moving a stolen car across a state line: federal",
+        "The Bureau's only way in"
+      ],
+      "narration": "At first, the Bureau of Investigation could do almost nothing about them. Robberies and killings were state crimes. But there was one federal law they kept breaking, over and over. Driving a stolen car across a state line. In September nineteen thirty-two, a stolen Ford was found abandoned near Jackson, Michigan. By December, the Bureau was interested."
+    },
+    {
+      "type": "card",
+      "heading": "The medicine bottle",
+      "lines": [
+        "Ford stolen in Illinois",
+        "Abandoned in Pawhuska, Oklahoma",
+        "Prescription traced to Nacogdoches, Texas",
+        "Written for Clyde's aunt"
+      ],
+      "narration": "Then came the second Ford, the one stolen in Illinois and left in Pawhuska, Oklahoma, with the empty prescription bottle inside. Agents followed the label to a drugstore in Nacogdoches, Texas. The prescription was for Clyde's aunt. She told them that Clyde, Bonnie, and Clyde's brother L. C. Barrow had visited her, and that L. C. had taken the empty bottle from her son."
+    },
+    {
+      "type": "date",
+      "heading": "May 20, 1933",
+      "sub": "Dallas, Texas",
+      "narration": "That was enough. On May twentieth, nineteen thirty-three, a United States Commissioner at Dallas issued a federal warrant for Clyde Barrow and Bonnie Parker, for moving that stolen car from Dallas to Oklahoma. It was a small charge for two people suspected of so much. But it put the Bureau on the hunt. The Bureau's wanted notices carried their fingerprints, photographs and records. Over the next year, the chase would cross eight states."
+    },
+    {
+      "type": "timeline",
+      "heading": "Close calls, 1933",
+      "events": [
+        [
+          "Jul 29",
+          "Iowa: Buck fatally wounded, Blanche captured"
+        ],
+        [
+          "Nov",
+          "W. D. Jones captured in Houston"
+        ],
+        [
+          "Nov 22",
+          "Trap near Grand Prairie, Texas: they escape"
+        ]
+      ],
+      "narration": "The net kept tightening, and they kept slipping through it. On July twenty-ninth, nineteen thirty-three, a shootout in Iowa left Buck Barrow fatally wounded, and Blanche was captured. In November, W. D. Jones was arrested in Houston. On November twenty-second, a Dallas sheriff and his deputies set a trap near Grand Prairie, Texas. Bonnie and Clyde drove through the gunfire and escaped."
+    },
+    {
+      "type": "date",
+      "heading": "January 16, 1934",
+      "sub": "Eastham Prison Farm, near Waldo, Texas",
+      "narration": "Then Clyde did something nobody expected. On January sixteenth, nineteen thirty-four, he went back to the prison farm where he had once been held. According to the FBI, pistols had been hidden in a ditch beforehand. Two guards were shot, Clyde covered the escape with machine-gun fire, and five prisoners got away. One was Raymond Hamilton, serving sentences totaling more than two hundred years. Another was a young man from Louisiana. His name was Henry Methvin."
+    },
+    {
+      "type": "card",
+      "heading": "Spring 1934",
+      "lines": [
+        "April 1: two highway patrolmen shot near Grapevine, Texas",
+        "April 6: a constable mortally wounded, Miami, Oklahoma",
+        "A police chief abducted"
+      ],
+      "narration": "That spring, the violence got worse. On April first, near Grapevine, Texas, two young highway patrolmen were shot before they could draw their guns. Five days later, at Miami, Oklahoma, a constable was mortally wounded, and a police chief was abducted. By then, the FBI says, the pair were believed to have committed thirteen murders."
+    },
+    {
+      "type": "card",
+      "heading": "The Methvin connection",
+      "lines": [
+        "A car stolen in New Orleans",
+        "The Methvin family home in Louisiana",
+        "April 13: an agent places them nearby"
+      ],
+      "narration": "Agents kept working the one thread they had. They found that the pair were now driving a car stolen in New Orleans. And they found the link between the gang and Henry Methvin's family in Louisiana. On April thirteenth, an FBI agent learned that Bonnie and Clyde were in a remote area not far from the Methvin home."
+    },
+    {
+      "type": "name",
+      "heading": "Frank Hamer",
+      "sub": "Former Texas Ranger captain",
+      "narration": "The Bureau was not the only one hunting them. A former Texas Ranger captain, Frank Hamer, was on their trail. An FBI agent from New Orleans, Lester Kindell, worked alongside him, and took part in the discussions that led to the end, though he was not part of what happened next. And the ambush that followed was based on information from Hamer's investigation."
+    },
+    {
+      "type": "date",
+      "heading": "May 21, 1934",
+      "sub": "Black Lake, Louisiana",
+      "narration": "On the night of May twenty-first, nineteen thirty-four, Bonnie, Clyde and some of the Methvins held a party at Black Lake, Louisiana. The couple were expected to come back that way two days later."
+    },
+    {
+      "type": "date",
+      "heading": "May 23, 1934",
+      "sub": "Near Sailes, Bienville Parish, Louisiana",
+      "narration": "Before dawn on May twenty-third, officers from Louisiana and Texas hid in the bushes along a highway near Sailes, in Bienville Parish. In the early daylight, a car came down the road. Bonnie and Clyde were inside. When they tried to drive away, the officers opened fire. Both of them were killed instantly."
+    },
+    {
+      "type": "quote",
+      "quote": "Believed to have committed 13 murders and several robberies and burglaries.",
+      "source": "FBI, Bonnie and Clyde case history",
+      "narration": "The FBI's own summary is short. At the time of their deaths, Bonnie and Clyde were believed to have committed thirteen murders, and several robberies and burglaries."
+    },
+    {
+      "type": "card",
+      "heading": "Aftermath",
+      "lines": [
+        "Tens of thousands reportedly came to see them",
+        "Buried in separate cemeteries",
+        "About 1,000 FBI file pages released in 2009"
+      ],
+      "narration": "Tens of thousands of people reportedly came to see their bodies at two separate funeral homes. They were buried apart. And seventy-five years later, in two thousand nine, the FBI released nearly a thousand pages from its Dallas files on the case, a case cracked open by an empty medicine bottle in a stolen car."
+    },
+    {
+      "type": "title",
+      "kicker": "CASE 2 OF 3",
+      "heading": "The Barker/Karpis Gang",
+      "sub": "St. Paul, Minnesota, 1933 to 1936",
+      "narration": "Case two. The Barker Karpis Gang. Two kidnappings of wealthy men in the same city, two ransoms worth a fortune, and a fingerprint on a gasoline can."
+    },
+    {
+      "type": "name",
+      "heading": "Alvin Karpis",
+      "sub": "Born in Montreal, 1907",
+      "narration": "Alvin Karpis was born in Montreal in nineteen oh seven, under the name Karpavicz. After a burglary conviction in nineteen twenty-six, and a jailbreak in nineteen thirty, he turned to crime full time. In nineteen thirty, at the Kansas State Penitentiary, he met a man named Fred Barker."
+    },
+    {
+      "type": "card",
+      "heading": "The Barkers",
+      "lines": [
+        "Fred Barker",
+        "Arthur \"Doc\" Barker",
+        "Kate \"Ma\" Barker, their mother"
+      ],
+      "narration": "Fred had a brother, Arthur, known as Doc. And they had a mother, Kate Barker, the woman history would remember as Ma Barker. The FBI describes her as a mother known to help her criminal sons. Together with Karpis and a network of associates, the Barker brothers robbed banks and trains."
+    },
+    {
+      "type": "date",
+      "heading": "December 1932",
+      "sub": "Minneapolis, Minnesota",
+      "narration": "Their base was St. Paul, Minnesota. In nineteen thirty-two, they rented a house there, posing as musicians. In December nineteen thirty-two, they robbed a bank in Minneapolis. During the robbery and the getaway, a police officer and a bystander were killed. But the gang's next idea would be far more ambitious."
+    },
+    {
+      "type": "date",
+      "heading": "Summer 1933",
+      "sub": "St. Paul, Minnesota",
+      "narration": "In the summer of nineteen thirty-three, William Hamm Junior, president of the Theodore Hamm Brewing Company, was pushed into a car in St. Paul. He was taken to Wisconsin, and forced to sign four ransom notes. He was held at a hideout in Bensenville, Illinois, until more than a hundred thousand dollars was paid. Then he was released near Wyoming, Minnesota."
+    },
+    {
+      "type": "card",
+      "heading": "September 6, 1933",
+      "lines": [
+        "Ransom notes sent to the FBI Laboratory",
+        "Silver nitrate raises hidden prints",
+        "Prints tied to Karpis and Doc Barker"
+      ],
+      "narration": "The kidnappers thought they had been careful. They had not. On September sixth, nineteen thirty-three, the FBI Laboratory treated the ransom notes with a chemical called silver nitrate, which can bring hidden fingerprints to the surface. The prints tied the notes to Alvin Karpis, Doc Barker, Charles Fitzgerald and others."
+    },
+    {
+      "type": "quote",
+      "quote": "They'd left their fingerprints behind, all over the ransom notes.",
+      "source": "FBI, Barker/Karpis Gang case history",
+      "narration": "As the FBI puts it, they had left their fingerprints behind, all over the ransom notes."
+    },
+    {
+      "type": "date",
+      "heading": "January 17, 1934",
+      "sub": "St. Paul, Minnesota",
+      "narration": "Before agents could close in, the gang struck again, in the same city. On January seventeenth, nineteen thirty-four, a St. Paul banker named Edward Bremer was snatched. A car blocked his path at a street corner. This time, the demand was two hundred thousand dollars, in five and ten dollar bills."
+    },
+    {
+      "type": "card",
+      "heading": "The negotiation",
+      "lines": [
+        "Newspaper ad: \"We are ready Alice\"",
+        "Father demands a note in his son's handwriting",
+        "The ransom is paid"
+      ],
+      "narration": "A family friend, Walter Magee, was told to place a message in the personal ads of the Minneapolis Tribune: We are ready, Alice. Bremer's father refused to pay until he saw a note in his son's own handwriting. The ransom was paid. About three weeks after he was taken, Edward Bremer was released."
+    },
+    {
+      "type": "card",
+      "heading": "Dirty money",
+      "lines": [
+        "Ransom passed from hand to hand",
+        "Hunting for ways to launder it",
+        "Back-room surgery to hide fingerprints"
+      ],
+      "narration": "But the money was dangerous to spend. Gang members passed the ransom loot back and forth, looking for ways to launder the bills. Three of them went as far as back-room plastic surgery, to hide their fingerprints and their identities."
+    },
+    {
+      "type": "card",
+      "heading": "The gasoline can",
+      "lines": [
+        "An empty gas can along the kidnapping route",
+        "Found and turned in",
+        "One fingerprint: Doc Barker's"
+      ],
+      "narration": "Then came the clue that broke the case. An empty gasoline can had been left along the kidnapping route. According to the FBI, a local police officer found it. On that can was a single fingerprint. It belonged to Doc Barker. The evidence from the Bremer case led agents to Doc and Fred Barker, Alvin Karpis, and a long list of their associates."
+    },
+    {
+      "type": "date",
+      "heading": "Late 1934",
+      "sub": "Miami, then Lake Weir, Florida",
+      "narration": "The gang scattered. In late September nineteen thirty-four, Fred Barker and another gang member checked into the El Commodore Hotel in Miami under false names, with Ma Barker. When Fred asked for somewhere quiet, the manager pointed him to a friend's cottage on Lake Weir, in central Florida. In November, the Barkers moved in."
+    },
+    {
+      "type": "date",
+      "heading": "January 8, 1935",
+      "sub": "Chicago, Illinois",
+      "narration": "Agents tracked Doc Barker to a home in Chicago. On January eighth, nineteen thirty-five, he was arrested there without a fight. That same night, agents arrested other members of the gang. One of them, Russell Gibson, fought back while wearing a bulletproof vest, and was mortally wounded. And in the Chicago search, agents found a map of Florida, with Lake Weir circled."
+    },
+    {
+      "type": "date",
+      "heading": "January 16, 1935",
+      "sub": "Lake Weir, Florida",
+      "narration": "A little after five in the morning on January sixteenth, nineteen thirty-five, agents led by Earl Connelly surrounded the cottage and called for surrender. Silence. They called again. They fired tear gas. Someone inside shouted, all right, go ahead. Then machine-gun fire came from an upstairs window."
+    },
+    {
+      "type": "quote",
+      "quote": "Both Ma and Fred, it was soon learned, were dead.",
+      "source": "FBI, Barker/Karpis Gang case history",
+      "narration": "The shooting went on for hours. By ten thirty that morning it was over, and as the FBI puts it, both Ma and Fred, it was soon learned, were dead."
+    },
+    {
+      "type": "card",
+      "heading": "April 1936",
+      "lines": [
+        "Senate hearing in Washington",
+        "Senator McKellar questions Hoover",
+        "How many arrests had he made himself?"
+      ],
+      "narration": "That left Alvin Karpis, the last big name still free. And the end of his run was shaped by a hearing in Washington. In April nineteen thirty-six, Senator Kenneth McKellar challenged J. Edgar Hoover over how many arrests he had personally made. Hoover vowed he would be there for the next big one."
+    },
+    {
+      "type": "date",
+      "heading": "May 1, 1936",
+      "sub": "Canal Street, New Orleans",
+      "narration": "Later that month, Karpis was found in New Orleans. Hoover flew there and joined the team watching an apartment on Canal Street. On May first, nineteen thirty-six, a little after five in the evening, Karpis and two others got into a Plymouth coupe. Hoover gave the signal, and agents closed in. The Director ordered Karpis to be cuffed. Nobody had brought handcuffs. An agent used his necktie instead."
+    },
+    {
+      "type": "card",
+      "heading": "Aftermath",
+      "lines": [
+        "Karpis pleads guilty: life sentence",
+        "Twenty-six years on Alcatraz",
+        "Paroled in the late 1960s",
+        "Doc Barker also sent to Alcatraz"
+      ],
+      "narration": "Karpis pleaded guilty to the Hamm kidnapping and was sentenced to life. He served twenty-six years on Alcatraz, and was paroled in the late nineteen sixties. Doc Barker was also sent to Alcatraz. Two kidnappings had made the gang rich. A fingerprint on a gasoline can had helped bring it down."
+    },
+    {
+      "type": "title",
+      "kicker": "CASE 3 OF 3",
+      "heading": "Machine Gun Kelly",
+      "sub": "Oklahoma City, 1933",
+      "narration": "Case three. Machine Gun Kelly. A wealthy oilman taken from his own porch, a ransom handed over on a Kansas City street, and a hostage who turned his own captivity into evidence."
+    },
+    {
+      "type": "name",
+      "heading": "George \"Machine Gun\" Kelly",
+      "sub": "Born George Kelly Barnes, Tennessee",
+      "narration": "He was born George Kelly Barnes, in Tennessee, in the eighteen nineties. He was a bootlegger and a bank robber. He married a woman named Kathryn Thorne. According to the FBI, it was Kathryn who bought him a machine gun, and gave him the nickname that made him famous."
+    },
+    {
+      "type": "date",
+      "heading": "July 22, 1933 — 11:15 p.m.",
+      "sub": "Oklahoma City, Oklahoma",
+      "narration": "On July twenty-second, nineteen thirty-three, at about eleven fifteen at night, two couples were playing bridge on a screened porch in Oklahoma City. The house belonged to Charles Urschel, a wealthy oilman. Two armed men walked in, one of them carrying a machine gun. They did not know which man was Urschel, so they took both him and his guest, Walter Jarrett."
+    },
+    {
+      "type": "card",
+      "heading": "July 23 to 26",
+      "lines": [
+        "Jarrett released, robbed of $50",
+        "A package via Western Union",
+        "Demand: $200,000 in used $20 bills"
+      ],
+      "narration": "Once they had worked out who was who, the kidnappers robbed Jarrett of fifty dollars and let him go near the city. Days later, a package arrived by Western Union for a Tulsa oilman, J. G. Catlett. Inside was a note meant for E. E. Kirkpatrick, who would act for the family. It demanded two hundred thousand dollars, in used twenty dollar bills."
+    },
+    {
+      "type": "quote",
+      "quote": "It will be useless for you to attempt taking notes of SERIAL NUMBERS.",
+      "source": "Ransom letter, as quoted in the FBI's case history",
+      "narration": "The kidnappers even warned them. It will be useless for you to attempt taking notes of serial numbers, the letter said. The FBI recorded the serial numbers of every bill anyway."
+    },
+    {
+      "type": "date",
+      "heading": "July 30, 1933",
+      "sub": "Kansas City, Missouri",
+      "narration": "Kirkpatrick was sent on a train to Kansas City, told to throw the bag off when he saw two fires along the tracks. No fires appeared. Then, on the evening of Sunday, July thirtieth, his phone rang. This is Moore, the voice said. Kirkpatrick was told to walk toward the LaSalle Hotel. At about six o'clock, a well-dressed man stepped up and took the bag. That man was later identified as George Kelly."
+    },
+    {
+      "type": "date",
+      "heading": "July 31, 1933",
+      "sub": "Near Norman, Oklahoma",
+      "narration": "The next night, Charles Urschel was let go near Norman, Oklahoma, with ten dollars in his pocket. He was home by about eleven thirty. And as soon as agents sat down with him, they realized something. Their best witness had spent his captivity studying everything around him."
+    },
+    {
+      "type": "card",
+      "heading": "What Urschel remembered",
+      "lines": [
+        "Two oil fields, the smell of gas",
+        "A woman saying the crops were 'burned up'",
+        "Roosters, pigs, a squeaking well pulley",
+        "Water with a mineral taste"
+      ],
+      "narration": "Blindfolded on the drive, he had felt the car pass two oil fields, and smelled the gas. At a filling station, he heard a woman say the crops were burned up. Where he was held, he heard roosters and pigs, and a well with a squeaking pulley. The water had a mineral taste. And according to one account, he left his fingerprints on everything he could reach."
+    },
+    {
+      "type": "card",
+      "heading": "The airplane",
+      "lines": [
+        "A plane overhead every day",
+        "About 9:45 a.m. and 5:45 p.m.",
+        "Sunday: heavy rain, no morning plane"
+      ],
+      "narration": "But the most important thing he remembered was the sky. Every day, an airplane passed over at about nine forty-five in the morning, and again at about five forty-five in the evening. He checked the times on his watch. Except on Sunday. That day, there was a heavy rain, and the morning plane never came."
+    },
+    {
+      "type": "card",
+      "heading": "Checking the flights",
+      "lines": [
+        "American Airways: Fort Worth to Amarillo",
+        "Over Paradise, Texas, about 9:40 and 5:40",
+        "July 30: first real rain since May 20",
+        "That day, the plane flew around a storm"
+      ],
+      "narration": "Agents checked the airline schedules. The American Airways flight between Fort Worth and Amarillo passed over the area around Paradise, Texas, at about nine forty in the morning and five forty in the evening. And on Sunday, July thirtieth, Paradise had its first real rain since May twentieth. That morning, the plane had flown around a storm, and never passed over."
+    },
+    {
+      "type": "card",
+      "heading": "Another version",
+      "lines": [
+        "Early tips pointed to the Kellys",
+        "A Fort Worth detective flagged them",
+        "A historian questions the 'scientific' story"
+      ],
+      "narration": "There is a complication. Agents had information pointing to George and Kathryn Kelly as early as July twenty-fourth. One account credits a Fort Worth detective, Ed Weatherford, with flagging them early. And historian Bryan Burrough has questioned whether the farm was really found by pure scientific deduction. What is not in question is where the trail led. Near Paradise lived Kathryn Kelly's mother, Ora Shannon."
+    },
+    {
+      "type": "date",
+      "heading": "August 12, 1933",
+      "sub": "The Shannon farm, Paradise, Texas",
+      "narration": "On August tenth, an agent visited the Shannon place under a pretext. Two days later, early on August twelfth, agents raided the farm. They found Harvey Bailey, a wanted bank robber, with a machine gun and eleven hundred dollars. Seven hundred of it was ransom money. Urschel walked the property, and recognized it all: the chain, the bucket, the tin cup, and the voices of the men who had guarded him."
+    },
+    {
+      "type": "card",
+      "heading": "The net closes",
+      "lines": [
+        "Same day: Albert Bates arrested in Denver",
+        "$660 of ransom money on him",
+        "September 4: Bailey escapes, recaptured the same day"
+      ],
+      "narration": "That same day, Kelly's partner, Albert Bates, was arrested in Denver, with six hundred and sixty dollars of ransom money. On September fourth, Harvey Bailey broke out of the Dallas County Jail with hacksaws and a revolver smuggled in by a jailer. He was recaptured the same day in Ardmore, Oklahoma. During the trial, the Kellys wrote letters threatening Urschel, the witnesses, the prosecutor and the judge."
+    },
+    {
+      "type": "date",
+      "heading": "September 26, 1933",
+      "sub": "Memphis, Tennessee",
+      "narration": "George and Kathryn Kelly were still free, until early on September twenty-sixth, nineteen thirty-three. FBI agents and Memphis police raided a house in Memphis. Kelly was unarmed. He was found standing in a corner of a bedroom, with his hands raised."
+    },
+    {
+      "type": "quote",
+      "quote": "Did Kelly really say those words? Probably not.",
+      "source": "FBI, on the 'Don't shoot, G-Men' legend",
+      "label": "The legend",
+      "narration": "Legend says Kelly cried out, don't shoot, G-men, and gave FBI agents their famous nickname. But the FBI itself has looked at that story. Did Kelly really say those words? Probably not, the Bureau says. The earliest version appeared in a newspaper months later."
+    },
+    {
+      "type": "card",
+      "heading": "The verdicts",
+      "lines": [
+        "Movie cameras in a federal courtroom",
+        "Oct 12, 1933: George and Kathryn Kelly, life",
+        "21 people convicted, 6 life sentences",
+        "$73,250 dug up from a cotton patch"
+      ],
+      "narration": "The trial in Oklahoma City was one of the first ever filmed, and the first in a federal courtroom to allow movie cameras. Bailey, Bates, and Robert and Ora Shannon were sentenced to life. On October twelfth, nineteen thirty-three, George and Kathryn Kelly were convicted and sentenced to life as well. In all, twenty-one people were convicted, six of them to life. And seventy-three thousand, two hundred and fifty dollars of the ransom was dug up from a cotton patch on a Texas ranch belonging to a man named Cass Coleman."
+    },
+    {
+      "type": "card",
+      "heading": "Aftermath",
+      "lines": [
+        "Kelly: seventeen years on Alcatraz",
+        "Died at Leavenworth, July 1954",
+        "Kathryn and Ora Shannon released, 1958"
+      ],
+      "narration": "George Kelly spent seventeen years on Alcatraz. He died of a heart attack at Leavenworth in July nineteen fifty-four. Kathryn Kelly and her mother were released in nineteen fifty-eight. And one more detail, from a local history: Charles Urschel, the man they kidnapped, paid for the college education of Kathryn's daughter."
+    },
+    {
+      "type": "end",
+      "heading": "Which clue would you have spotted?",
+      "sub": "Here we open the case files everyone thought were closed.",
+      "narration": "An empty medicine bottle. A fingerprint on a gasoline can. And an airplane that did not fly over on a rainy Sunday. If you had been working these files, which of those three clues do you think you would have spotted first? Tell me in the comments. Here we open the case files everyone thought were closed."
+    }
+  ],
+  "short": {
+    "scenes": [
+      {
+        "type": "date",
+        "heading": "July 1933",
+        "sub": "Somewhere in Texas",
+        "narration": "A kidnapped oilman was held blindfolded on a farm, and every day he listened for one sound. An airplane, passing overhead."
+      },
+      {
+        "type": "card",
+        "heading": "The airplane",
+        "lines": [
+          "About 9:45 a.m.",
+          "About 5:45 p.m.",
+          "Sunday: rain, no plane"
+        ],
+        "narration": "It came at about nine forty-five every morning, and five forty-five every evening. But on Sunday, it rained, and the morning plane never came."
+      },
+      {
+        "type": "card",
+        "heading": "Paradise, Texas",
+        "lines": [
+          "Fort Worth to Amarillo flight",
+          "July 30: the plane flew around a storm"
+        ],
+        "narration": "The FBI checked the flight schedules, and the weather. It pointed them to a farm near Paradise, Texas, owned by Machine Gun Kelly's in-laws."
+      },
+      {
+        "type": "end",
+        "heading": "Full case on the channel",
+        "sub": "Case File Unsealed",
+        "narration": "The full case file is on our channel."
+      }
+    ]
+  }
+}
