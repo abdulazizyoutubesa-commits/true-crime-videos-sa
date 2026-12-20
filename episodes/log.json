@@ -46,6 +46,23 @@
       "zapier_run_id": "01a28f9f-98e1-7818-9046-421e1c145a8a",
       "branch": "ep-003-1930s-gangsters",
       "sha": "4d1a7a238bcf782d3e8085cfe9b116ad6546a779"
+    },
+    {
+      "number": "004",
+      "theme": "escapes & manhunts",
+      "cases": [
+        "John Elgin Johnson",
+        "Gerhard Arthur Puff",
+        "Alcatraz Escape"
+      ],
+      "slug": "004-escapes-and-manhunts",
+      "date": "2026-12-20",
+      "title": "3 Chilling TRUE Escape & Manhunt Cases, Including the Alcatraz Mystery That Was Never Solved",
+      "long_video_id": "REzsNMEJsoY",
+      "short_video_id": "_2ZoL0nRBC8",
+      "zapier_run_id": "01a294cc-94c6-7a29-bcaf-a0a49ec8f176",
+      "branch": "ep-004-escapes-and-manhunts",
+      "sha": "0257b04bb36d3b35b7328b446bd221a9c26b31ed"
     }
   ]
 }
