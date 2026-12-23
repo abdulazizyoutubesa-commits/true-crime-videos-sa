@@ -1,0 +1,23 @@
+name: Studio 11 upload
+on:
+  push:
+    branches: [studio11-upload]
+    paths: [job.json]
+permissions:
+  contents: read
+concurrency:
+  group: studio11-upload
+  cancel-in-progress: false
+jobs:
+  upload:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+          persist-credentials: false
+      - name: Run job
+        env:
+          STUDIO11_YT: ${{ secrets.STUDIO11_YT }}
+        run: python3 -I upload.py job.json
