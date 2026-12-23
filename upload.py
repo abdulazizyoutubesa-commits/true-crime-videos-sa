@@ -35,7 +35,7 @@ def http(method, url, data=None, headers=None, raw=False):
 
 def bearer():
     if time.time() > access["end"] - 120:
-        s = json.loads(os.environ["STUDIO11_YT"])
+        s = json.loads(os.environ["STUDIO11_YT"].strip())
         r = http("POST", TOKEN, urllib.parse.urlencode({**{k: s[k] for k in ("client_id", "client_secret", "refresh_token")}, "grant_type": "refresh_token"}).encode())
         access.update(t=r["access_token"], end=time.time() + int(r.get("expires_in", 3600)))
     return {"Authorization": "Bearer " + access["t"]}
@@ -126,6 +126,12 @@ def main():
     job = json.load(open(sys.argv[1], encoding="utf-8"))
     if not os.environ.get("STUDIO11_YT"):
         raise SystemExit("secret STUDIO11_YT is missing")
+    try:
+        ok = all(json.loads(os.environ["STUDIO11_YT"].strip()).get(k) for k in ("client_id", "client_secret", "refresh_token"))
+    except (ValueError, AttributeError):
+        ok = False
+    if not ok:
+        raise SystemExit("secret STUDIO11_YT does not hold the text that the linking program copied")
     me = api("GET", "channels", {"part": "id", "mine": "true"}).get("items", [])
     if [c["id"] for c in me] != [CHANNEL]:
         raise SystemExit("the key is for another channel; nothing was uploaded")
